@@ -1,0 +1,27 @@
+{
+  "name": "linked-list",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jikki-odin/linked-list.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/jikki-odin/linked-list/issues"
+  },
+  "homepage": "https://github.com/jikki-odin/linked-list#readme",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
